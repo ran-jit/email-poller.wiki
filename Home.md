@@ -2,7 +2,7 @@
 
 Email Poller is the process of automatically reading the unread emails from specified email account in certain period of interval to perform some operation dynamically.
 
-![Email Poller System](https://github.com/ran-jit/EmailPoller/blob/master/resources/email-poller-internal.jpg)
+![Email Poller System](https://github.com/ran-jit/email-poller/blob/master/resources/email-poller-internal.jpg)
 
 The following inputs are required for email polling actions,
   1. Protocol - Email server protocol - ex: "imaps"
@@ -20,4 +20,4 @@ The following inputs are required for email polling actions,
   * The POP3 server does not keep the email flag (read/unread) information. Whenever we are initiating the search request in email server, returns all the email messages. Due to this reason, the email poller system supports only IMAP server accounts.
 
 ## Downloads
-  * [1.0](https://github.com/ran-jit/EmailPoller/releases/tag/1.0)
+  * [1.0](https://github.com/ran-jit/email-poller/releases/tag/1.0)
