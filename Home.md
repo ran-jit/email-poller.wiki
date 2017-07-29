@@ -2,16 +2,20 @@
 
 Email Poller is the process of automatically reading the unread emails from specified email account in certain period of interval to perform some operation dynamically.
 
-![Email Poller System](https://github.com/ran-jit/email-poller/blob/master/resources/email-poller-internal.jpg)
+![Email Poller System](https://github.com/ran-jit/email-poller/blob/master/src/main/resources/email-poller-internal.jpg)
 
 The following inputs are required for email polling actions,
-  1. Protocol - Email server protocol - ex: "imaps"
-  2. Hostname - Email server host name - ex: "imap.gmail.com"
-  3. Username - Email account username
-  4. Password - Email account password
-  5. Look-up Folder - The folder to reading the emails - ex: "INBOX"
-  6. TLS Enabled - Email TLS configuration (default: false)
-  7. Email Message Action Factory – Factory to process the email message actions
+     
+     * Protocol             - Email server protocol                                - ex: imaps
+     * Host name            - Email server host name                               - ex: imap.gmail.com
+     * Port number          - Email server port number                             - ex: 143
+     * TLS Enabled          - Email TLS configuration (default: false)             - ex: true
+     * User name            - Email account username                               - ex: <USERNAME>
+     * Password             - Email account password                               - ex: <PASSWORD>
+     * Polling delay        - Email message polling delay in milliseconds          - ex: 120000
+     * Look-up Folder       - The folder to reading the emails                     - ex: "INBOX"
+     * Polling thread size  - Email message polling thread size (default: 1)       - ex: 2
+     * Handler factory      - Email message action handler factory
 
 #### Example
   * Examples are committed in test package.
