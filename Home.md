@@ -1,6 +1,6 @@
 #### Welcome to the Email Poller wiki!
 
-Email Poller is the process of automatically reading the unread emails from specified email account in certain period of interval to perform some operation dynamically.
+Email Poller is the process of automatically reading the unread emails from specified email account in certain period of interval to perform defined actions.
 
 ![Email Poller System](https://github.com/ran-jit/email-poller/blob/master/src/main/resources/email-poller-internal.jpg)
 
